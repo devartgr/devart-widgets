@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
+    <changelog>
+        <element>pkg_devartwidgets</element>
+        <type>package</type>
+        <version>2.0.5</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository URLs updated from joomla-devart-widgets to devart-widgets (manifest updateserver, update.xml, changelog/info URLs, README)</item>
+            <item>Dashboard: GitHub, JED and Demo hub cards with support note</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartwidgets package only</item>
+            <item>Bundled DevArt Sources companion 1.0.3</item>
+            <item>No database schema changes</item>
+        </note>
+    </changelog>
+
 
 
     <changelog>
