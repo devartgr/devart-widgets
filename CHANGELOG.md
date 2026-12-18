@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.0.6 — 2026-12-18
+
+- Fresh install enables `plg_content_devartwidgets` so shortcodes and article cache bumps work without a manual Plugins toggle (updates still preserve an intentional disable)
+- Component installer skips postflight work on uninstall so `keep_data_on_uninstall=0` does not recreate empty list tables
+- Fix `WidgetPathsTest` expectations for the post-2.0.3 `JPATH_CACHE` shared cache base
+- Replace remaining `getQuery(true)` with `createQuery()` in the package installer and content plugin
+- Requires Joomla 6.0+ and PHP 8.3+. No database schema changes.
+
+## 2.0.5 — 2026-12-14
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository URLs updated from `joomla-devart-widgets` to `devart-widgets`
+- Dashboard: GitHub, JED and Demo hub cards with support note
+- Bundled DevArt Sources companion 1.0.3
+- Requires Joomla 6.0+ and PHP 8.3+. No database schema changes.
+
+## 2.0.4 - 2026-12-09
+
+Fix Hover Feature Cards mobile flicker with autoplay video + `image-zoom-overlay`: sticky `:hover` layout swaps + video CSS scale caused rapid flicker. Desktop hover stays on fine-pointer + `min-width: 981px`; mobile/narrow keeps the **same overlay effect** via tap-to-toggle (`.is-dw-hfc-active`). Videos are never CSS-scaled. Manifest `creationDate` set to `2026-12-09`. Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes.
+
 ## 2.0.3 - 2026-11-07
 
 Fix Widgets payload cache so **System → Clear Cache** / `cache:clean` (and CF purge of HTML) take effect immediately. Cache base aligned with `JPATH_CACHE` / Global Config `cache_path` (same pattern as News/Slider); leftover `JPATH_ROOT/cache/com_devartwidgets` scrubbed on purge/update; content plugin bumps generation on article/category save, state, delete, and featured. Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes.

@@ -3,6 +3,23 @@
     <changelog>
         <element>pkg_devartwidgets</element>
         <type>package</type>
+        <version>2.0.6</version>
+        <fix>
+            <item>Fresh install enables plg_content_devartwidgets (shortcodes and article cache bumps); updates preserve intentional disable</item>
+            <item>Component installer skips postflight on uninstall so keep_data_on_uninstall=0 does not recreate empty list tables</item>
+            <item>Fix WidgetPathsTest expectations for the post-2.0.3 JPATH_CACHE shared cache base</item>
+            <item>Replace remaining getQuery(true) with createQuery() in the package installer and content plugin</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartwidgets package only</item>
+            <item>No database schema changes</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartwidgets</element>
+        <type>package</type>
         <version>2.0.5</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
